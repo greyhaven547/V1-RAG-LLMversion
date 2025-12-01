@@ -66,4 +66,4 @@ def create_app(index_dir: Path = Path("indexes/default"), config_path: Path = No
     return app
 
 
-# app instance created lazily by uvicorn factory
+app = create_app()
